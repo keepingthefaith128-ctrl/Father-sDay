@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Father's Day Cryptogram · Interactive</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="game-container" id="app">
+  <h1>
+    👔 FATHER'S DAY
+    <small>level <span id="levelDisplay">1</span>/<span id="totalLevels">5</span></small>
+  </h1>
+
+  <!-- Instructions -->
+  <div class="instructions">
+    <p>📝 <strong>How to play:</strong> Click a <strong>letter</strong> below, then click an <strong>empty slot</strong> above to place it. 
+    🟢 Green = correct! 🔴 Red = wrong, try again!</p>
+  </div>
+
+  <!-- cipher display -->
+  <div class="cipher-display">
+    <div class="cipher-text" id="cipherDisplay">
+      <!-- Rendered by JS -->
+    </div>
+    <div class="letter-hints" id="letterHints"></div>
+  </div>
+
+  <!-- status -->
+  <div class="status-bar">
+    <div class="progress">🧩 <span id="progressCount">0</span> / <span id="totalCount">0</span></div>
+    <button class="reset-btn" id="resetGameBtn">🔄 restart levels</button>
+  </div>
+
+  <!-- Selected letter display -->
+  <div class="selected-display">
+    <span>Selected: </span>
+    <span class="selected-letter" id="selectedLetter">—</span>
+    <span class="selected-hint" id="selectedHint">Click a letter below</span>
+  </div>
+
+  <!-- Letter bank (clickable) -->
+  <div class="keyboard-area" id="keyboardContainer">
+    <!-- Rendered by JS -->
+  </div>
+
+  <!-- action row -->
+  <div class="action-row">
+    <button class="action-btn" id="undoBtn">↩️ Undo</button>
+    <button class="action-btn" id="redoBtn">↪️ Redo</button>
+    <button class="action-btn" id="clearBtn">🗑️ Clear All</button>
+    <button class="action-btn" id="giveHintBtn">💡 Hint</button>
+  </div>
+
+  <!-- message -->
+  <div class="message-box" id="messageBox">❤️ Match the letters to reveal the message!</div>
+  <div class="footer">— Each letter represents a different letter —</div>
+</div>
+
+<!-- Celebration overlay -->
+<div class="celebration-overlay" id="celebrationOverlay">
+  <div class="celebration-content">
+    <div class="heart-message" id="heartMessage">
+      <h2>❤️ Happy Father's Day ❤️</h2>
+      <p>To one of the most patient men in the world.</p>
+      <p>I love you more than I can express (which is frustrating, because I definitely inherited your dry humor and not your eloquence).</p>
+      <p>Thanks for the steady presence, the life lessons, and for never once pointing out how expensive my childhood mistakes must have been.</p>
+      <p style="font-size:1.5rem;margin-top:1rem;">🎉 I love you, Dad! 🎉</p>
+      <button class="celebration-btn" id="closeCelebration">❤️ Continue ❤️</button>
+    </div>
+  </div>
+  <div id="balloonContainer"></div>
+  <div id="confettiContainer"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
